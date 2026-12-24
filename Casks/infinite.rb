@@ -1,6 +1,6 @@
 cask "infinite" do
-  version "2.3.3"
-  sha256 "be31830f9f532a466bd3cfcaa7f5c2fa3d14f5ebd410778fd5fae14557503fa4"
+  version "2.4.0"
+  sha256 "7b7dc91cab5072030f6d49e50ad4dd1ae7da72ca0f94fd3049a44601a74b62b7"
 
   url "https://github.com/n1m21n/Infinite/releases/download/v#{version}/Infinite.dmg",
       verified: "github.com/n1m21n/Infinite/"
